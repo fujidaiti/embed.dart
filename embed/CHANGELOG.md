@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 1.7.2
+
+- Relax the build constraint from `>=3.0.0 <5.0.0` to `>=3.0.0 <6.0.0` ([#59])
+
+[#59]: https://github.com/fujidaiti/embed.dart/issues/59
+
 ## 1.7.1
 
 - Relax the analyzer constraint from `^14.1.0` to `>=10.0.0 <15.0.0` ([#51])
